@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <title>Política de Privacidade — FrontSea GPS / FrontSea GPS Logger</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Privacidade da aplicação Android FrontSea GPS / FrontSea GPS Logger (com.frontsea.gps).">
+  <link rel="canonical" href="https://frontseaintelligence.com/pt/gps/privacy/">
+  <link rel="alternate" hreflang="en" href="https://frontseaintelligence.com/gps/privacy/">
+  <link rel="alternate" hreflang="pt-PT" href="https://frontseaintelligence.com/pt/gps/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://frontseaintelligence.com/gps/privacy/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05080d;
+      --text: #e6eef6;
+      --text-muted: rgba(230, 238, 246, 0.65);
+      --text-soft: rgba(230, 238, 246, 0.88);
+      --border: rgba(230, 238, 246, 0.1);
+      --border-hover: rgba(230, 238, 246, 0.22);
+      --blue: #4da6ff;
+      --blue-glow: rgba(77, 166, 255, 0.15);
+      --yellow: #eab308;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --content-width: 760px;
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: var(--bg);
+    }
+
+    .bg-gradient {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(77, 166, 255, 0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(30, 100, 200, 0.06) 0%, transparent 50%);
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      padding: clamp(2rem, 6vw, 4rem) 0 5rem;
+    }
+
+    .container {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover { color: var(--text); }
+
+    .page-header {
+      margin-bottom: 2rem;
+    }
+
+    .page-header img {
+      width: 64px;
+      margin-bottom: 1.25rem;
+      filter: drop-shadow(0 0 20px var(--blue-glow));
+    }
+
+    .page-header h1 {
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .page-nav {
+      font-size: 0.95rem;
+      margin: 0 0 1rem;
+      color: var(--text-muted);
+    }
+
+    .page-nav a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .page-nav a:hover { text-decoration: underline; }
+
+    .page-nav .sep {
+      margin: 0 0.55rem;
+      color: var(--text-muted);
+    }
+
+    .page-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0 0 0.35rem;
+    }
+
+    .page-meta:last-child { margin-bottom: 0; }
+
+    .page-meta code,
+    .policy-content code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.05em 0.35em;
+    }
+
+    .policy-content {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+    }
+
+    .policy-content h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 2rem 0 0.75rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .policy-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .policy-content h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin: 1.4rem 0 0.6rem;
+      color: var(--text);
+    }
+
+    .policy-content p,
+    .policy-content li {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      line-height: 1.75;
+    }
+
+    .policy-content p { margin: 0 0 1rem; }
+
+    .policy-content ul,
+    .policy-content ol {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    .policy-content li { margin-bottom: 0.45rem; }
+
+    .policy-content li > ul,
+    .policy-content li > ol {
+      margin: 0.45rem 0 0.2rem;
+    }
+
+    .policy-content a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .policy-content a:hover { text-decoration: underline; }
+
+    .policy-content a code {
+      color: var(--blue);
+    }
+
+    .policy-content blockquote {
+      margin: 0 0 1.25rem;
+      padding: 1rem 1.15rem;
+      background: rgba(77, 166, 255, 0.06);
+      border: 1px solid rgba(77, 166, 255, 0.28);
+      border-left: 3px solid var(--blue);
+      border-radius: var(--radius-sm);
+    }
+
+    .policy-content blockquote p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 1.75rem 0;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 1.5rem;
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .site-footer p { margin: 0.25rem 0; }
+
+    .site-footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .site-footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <div class="bg-layer" aria-hidden="true"></div>
+  <div class="bg-gradient" aria-hidden="true"></div>
+
+  <div class="page">
+    <div class="container">
+
+      <a href="/" class="back-link">← Voltar à FrontSea Intelligence</a>
+
+      <header class="page-header">
+        <img src="/logo-dark.png" alt="FrontSea Intelligence">
+        <h1>Política de Privacidade — FrontSea GPS / FrontSea GPS Logger</h1>
+        <p class="page-nav">
+          <strong>English:</strong> <a href="/gps/privacy/">https://frontseaintelligence.com/gps/privacy/</a><span class="sep">·</span><a href="/pt/gps/terms/">Termos de Utilização</a>
+        </p>
+        <p class="page-meta"><strong>Última atualização:</strong> 2026-11-21</p>
+        <p class="page-meta"><strong>Aplicação:</strong> FrontSea GPS / FrontSea GPS Logger (<code>com.frontsea.gps</code>), versão 1.0.3+</p>
+        <p class="page-meta"><strong>Descrição resumida:</strong> <em>«Logger GNSS marítimo: o registo funciona offline, o mapa necessita de ligação à Internet.»</em></p>
+      </header>
+
+      <article class="policy-content">
+        <h2>1. Identificação do Responsável pelo Tratamento e Papel Limitado</h2>
+        <p>A presente Política de Privacidade explica como são tratados os dados pessoais na utilização da aplicação Android <strong>FrontSea GPS</strong> / <strong>FrontSea GPS Logger</strong> («Aplicação»):</p>
+        <ul>
+        <li><strong>Responsável pelo Tratamento / Fornecedor:</strong> Diogo Bravo Botelho Moniz, agindo em nome próprio na qualidade de trabalhador independente / empresário em nome individual com atividade aberta em Portugal, sob a marca <strong>FrontSea Intelligence</strong></li>
+        <li><strong>Número de Identificação Fiscal (NIF):</strong> 234623470<br />
+        <em>(O NIF é publicado em cumprimento do dever de informação do prestador previsto no artigo 10.º, n.º 1, alínea d), do Decreto-Lei n.º 7/2004, de 7 de janeiro, relativo aos serviços da sociedade de informação / comércio eletrónico, que exige a disponibilização permanente e de fácil acesso de elementos completos de identificação, incluindo o número de identificação fiscal. Texto consolidado oficial, última alteração em 15 de abril de 2026, em vigor: <a href="https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-73199154">https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-73199154</a>)</em></li>
+        <li><strong>Morada:</strong> Rua da Trindade n.º 12, 4.º andar, 1200-468 Lisboa, Portugal</li>
+        <li><strong>País de estabelecimento:</strong> Portugal</li>
+        <li><strong>Email de contacto:</strong> <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a></li>
+        <li><strong>Sítio web:</strong> <a href="https://frontseaintelligence.com"><code>https://frontseaintelligence.com</code></a></li>
+        </ul>
+        <p><strong>Finalidade da Aplicação:</strong> A finalidade principal da Aplicação <strong>não</strong> é a navegação. Trata-se de uma ferramenta técnica que (i) grava logs GNSS / de navegação de elevada qualidade localmente no dispositivo, para posterior análise técnica, e (ii) opcionalmente envia a posição atual do dispositivo, através do GPS Bridge, em sentenças NMEA por USB ou Wi-Fi local (porta TCP <code>10110</code>) para software de navegação de terceiros que <strong>o utilizador</strong> escolhe e liga (exemplos incluem TimeZero e OpenCPN, referidos apenas a título de exemplo, sem afiliação ou endosso).</p>
+        <p><strong>Nota importante — Arquitetura Local-First e Papel Limitado no RGPD:</strong><br />
+        A Aplicação foi concebida segundo o princípio da proteção de dados desde a conceção e por defeito (artigo 25.º do RGPD). <strong>A FrontSea não opera qualquer servidor de retaguarda (<em>backend</em>) para esta Aplicação e nunca recebe, recolhe nem acede aos seus trajetos GNSS, registos de viagens, exportações, fluxo de posição do GPS Bridge ou identificadores do dispositivo.</strong> O papel da FrontSea enquanto responsável pelo tratamento ao abrigo do Regulamento (UE) 2016/679 («RGPD») limita-se, assim, a:</p>
+        <ol>
+        <li>fazer com que a Aplicação inicie pedidos HTTPS de mosaicos de mapa à OpenStreetMap Foundation quando o utilizador visualiza o mapa online (Secção 3);</li>
+        <li>tratar mensagens de correio eletrónico de suporte enviadas voluntariamente pelo utilizador para <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a>; e</li>
+        <li>consultar métricas agregadas e anónimas disponibilizadas pela Google Play Console.</li>
+        </ol>
+        <h2>2. Dados Armazenados Apenas no Dispositivo (Não Recolhidos pela FrontSea)</h2>
+        <p>A Aplicação <strong>não</strong> dispõe de contas de utilizador nem autenticação, e <strong>não</strong> integra SDKs de analytics, relatórios de falhas (<em>crash reporting</em>), publicidade nem identificadores de rastreio (sem <code>AD_ID</code>, IMEI, número de série ou Android ID).</p>
+        <p>Todos os dados de viagens são armazenados <strong>exclusivamente no seu dispositivo</strong> numa base de dados local Room (SQLite):</p>
+        <ul>
+        <li><strong>Por viagem:</strong> identificador UUID aleatório, datas/horas UTC, distâncias e estatísticas de velocidade.</li>
+        <li><strong>Por amostra GNSS:</strong> marca temporal, latitude, longitude, velocidade, rumo, altitude, precisão, número de satélites e tipo de fixação (GNSS bruto do dispositivo, sem Fused Location).</li>
+        <li><strong>Metadados do dispositivo na interface:</strong> modelo, fabricante e versão do Android são apresentados apenas localmente no ecrã de detalhe da viagem; <strong>não</strong> são enviados para fora do dispositivo nem incluídos nas exportações GPX, CSV ou JSONL.</li>
+        </ul>
+        <h2>3. Tráfego de Rede — Mosaicos de Mapa da OpenStreetMap Foundation (OSMF)</h2>
+        <p>O <strong>único</strong> tráfego de Internet gerado pela Aplicação ocorre quando a vista de mapa interativo (Leaflet 1.9.4 numa WebView isolada com lista de anfitriões permitidos e política CSP <code>connect-src 'none'</code>) descarrega mosaicos padrão de:</p>
+        <ul>
+        <li><a href="https://tile.openstreetmap.org/{z}/{x}/{y}.png"><code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code></a> (com cabeçalho HTTP <code>User-Agent: FrontSeaGPS/&lt;versão&gt;</code>).</li>
+        </ul>
+        <p><strong>Informação transmitida à OSMF:</strong></p>
+        <ul>
+        <li>O seu <strong>endereço IP</strong>, o cabeçalho <code>User-Agent</code> da Aplicação e as coordenadas dos mosaicos solicitados (<code>z/x/y</code>), que revelam a <strong>área aproximada do mapa</strong> visualizada no ecrã (os seus registos GNSS brutos <strong>não</strong> são enviados).</li>
+        </ul>
+        <p><strong>Quem trata estes dados e onde:</strong></p>
+        <ul>
+        <li>Os mosaicos são fornecidos pela <strong>OpenStreetMap Foundation (OSMF)</strong>, entidade terceira independente, através da sua rede global CDN de servidores de <em>cache</em> (o encaminhamento Geo-DNS direciona os pedidos para o servidor mais próximo, podendo situar-se dentro ou fora do Espaço Económico Europeu consoante a sua localização e rede).</li>
+        <li>De acordo com a <strong>Política de Privacidade da OSMF</strong> (<a href="https://osmfoundation.org/wiki/Privacy_Policy"><code>https://osmfoundation.org/wiki/Privacy_Policy</code></a>), a OSMF trata dados de acesso à rede (incluindo endereços IP e detalhes dos pedidos) com fundamento em interesse legítimo (artigo 6.º, n.º 1, alínea f), do RGPD) para operação, segurança e planeamento do serviço; a OSMF indica ainda que os endereços IP em analytics (Piwik/Matomo) são truncados a dois bytes e a informação detalhada de utilização é conservada por 180 dias.</li>
+        <li>O registo GNSS funciona integralmente offline sem carregar mosaicos.</li>
+        </ul>
+        <h2>4. Exportações Iniciadas pelo Utilizador e Pacote de Diagnósticos</h2>
+        <ol>
+        <li><strong>Exportação Manual:</strong> Pode exportar viagens em <strong>GPX, CSV ou JSONL</strong>, ou gerar um <strong>pacote de diagnósticos</strong>, através da folha de partilha do Android (via <code>FileProvider</code> não exportado limitado a <code>cache/exports/</code>). Cabe-lhe escolher a aplicação ou destinatário e assumir responsabilidade pelos ficheiros exportados.</li>
+        <li><strong>Cópia de Diagnósticos:</strong> Ao gerar um pacote de diagnósticos, é guardada uma cópia local no armazenamento específico da aplicação (<code>Android/data/com.frontsea.gps/files/diagnostics/</code>) para consulta ou nova partilha. Essa cópia nunca é enviada automaticamente para qualquer servidor.</li>
+        </ol>
+        <h2>5. GPS Bridge (Servidor TCP NMEA Local — Porta 10110)</h2>
+        <p>A Aplicação inclui um GPS Bridge opcional (<code>NmeaForegroundService</code>) que pode transmitir sentenças NMEA de localização em tempo real pela porta TCP <code>10110</code> para um máximo de 2 aplicações ou dispositivos clientes que <strong>o utilizador</strong> ligar (exemplos de software de navegação de terceiros incluem TimeZero e OpenCPN; são produtos independentes, referidos apenas a título de exemplo, sem afiliação ou endosso da FrontSea):</p>
+        <ul>
+        <li><strong>Modo USB (predefinido e retorno automático):</strong> Escuta apenas em <code>127.0.0.1</code> (localhost). Quando o bridge Wi-Fi é parado, a Aplicação regressa automaticamente ao modo USB.</li>
+        <li><strong>Modo Wi-Fi (opcional / opt-in):</strong> Ativado apenas após aceitação de um diálogo explícito de aviso. Na versão 1.0.3, o modo Wi-Fi transmite dados NMEA de localização na rede Wi-Fi/LAN local <strong>sem palavra-passe, código de emparelhamento nem cifragem</strong>. Enquanto o modo Wi-Fi estiver ativo, a sua posição fica exposta nessa rede local e qualquer dispositivo na mesma LAN poderá recebê-la. Utilize apenas redes fidedignas e seguras.</li>
+        </ul>
+        <p><strong>A FrontSea não recebe quaisquer dados de posição do GPS Bridge.</strong> Os dados do bridge são enviados <strong>apenas</strong> para o dispositivo ou software que o utilizador ligar na rede local ou por USB. Não são transmitidos para servidores da FrontSea (não existem para esta Aplicação) nem para qualquer destino controlado pela FrontSea.</p>
+        <h2>6. Cópias de Segurança Android (<code>allowBackup="true"</code> — Base de Dados de Viagens Excluída)</h2>
+        <p>O mecanismo de cópia de segurança do sistema Android está ativo (<code>android:allowBackup="true"</code>), <strong>com regras explícitas de exclusão</strong> (<code>data_extraction_rules</code> / <code>fullBackupContent</code>) para que a <strong>base de dados Room de viagens (trajetos e coordenadas GNSS gravadas) seja excluída das cópias de segurança na nuvem Google</strong>. Apenas preferências/definições não relativas às viagens podem ser incluídas na cópia de segurança do sistema operativo segundo as definições da sua conta Google. Os ficheiros de diagnóstico que escolha gerar podem ser incluídos na cópia de segurança Android do seu dispositivo, conforme as definições de cópia de segurança da sua conta Google; nunca são enviados para a FrontSea.</p>
+        <h2>7. Permissões da Aplicação e Finalidade</h2>
+        <ul>
+        <li><strong>Localização Precisa e Aproximada (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> Necessária para ler coordenadas GNSS brutas para registo de viagens, cálculo de velocidade/rumo e GPS Bridge. Antes do pedido de permissão do sistema Android, é apresentada uma divulgação proeminente na aplicação (explicando a gravação contínua mesmo com o ecrã desligado), que fica registada após aceitação.</li>
+        <li><strong>Serviços em Primeiro Plano (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> Necessários para manter a gravação ativa de viagens (<code>GnssForegroundService</code>) ou o GPS Bridge (<code>NmeaForegroundService</code>) com o ecrã desligado ou a aplicação minimizada, sempre com notificação persistente visível. A Aplicação <strong>não</strong> pede <code>ACCESS_BACKGROUND_LOCATION</code>.</li>
+        <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> Necessária no Android 13+ para exibir a notificação obrigatória de serviço ativo durante o registo ou o GPS Bridge.</li>
+        <li><strong>Internet e Estado da Rede (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Utilizados exclusivamente para carregar mosaicos online do OpenStreetMap e verificar conectividade do mapa.</li>
+        </ul>
+        <h2>8. Fundamentos Jurídicos (RGPD e ePrivacy)</h2>
+        <ul>
+        <li><strong>Registo GNSS e armazenamento Room no dispositivo:</strong> Efetuado localmente a pedido expresso do utilizador; enquadra-se na exceção de estrita necessidade do artigo 5.º, n.º 3, da Diretiva ePrivacy (2002/58/CE) / artigo 5.º, n.º 2, alínea b), da Lei n.º 41/2004, sem tratamento em servidor pela FrontSea.</li>
+        <li><strong>Pedidos de mosaicos ao OpenStreetMap (endereço IP e área visualizada enviados à OSMF):</strong> Iniciados quando utiliza a vista de mapa online; fundamento na execução da funcionalidade solicitada pelo utilizador (artigo 6.º, n.º 1, alínea b), do RGPD) ou interesse legítimo em disponibilizar mapa base online (artigo 6.º, n.º 1, alínea f), do RGPD).</li>
+        <li><strong>Comunicações de suporte:</strong> Se enviar email para <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a>, tratamos o endereço e conteúdo da mensagem para responder ao pedido (artigo 6.º, n.º 1, alíneas b) ou f), do RGPD).</li>
+        </ul>
+        <h2>9. Conservação, Direitos dos Titulares, Menores e Reclamação à CNPD</h2>
+        <ol>
+        <li><strong>Conservação:</strong> Os registos de viagens permanecem no dispositivo até que os elimine na Aplicação ou desinstale a Aplicação (nota: ficheiros exportados manualmente ou guardados em <code>Android/data/com.frontsea.gps/files/diagnostics/</code> devem ser apagados manualmente pelo utilizador se já não forem necessários). Os emails de suporte são conservados apenas pelo período necessário para resposta e cumprimento legal.</li>
+        <li><strong>Os Seus Direitos (Arts. 15.º–22.º RGPD):</strong> Tem direito de acesso, retificação, apagamento, limitação, oposição, portabilidade (quando aplicável) e retirada de consentimento a todo o tempo (através das definições de permissões Android). Como a FrontSea não guarda registos de viagens em servidor, o controlo faz-se diretamente no dispositivo; para dados eventualmente detidos pela FrontSea (ex., emails de suporte) ou esclarecimentos, contacte <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a>.</li>
+        <li><strong>Autoridade de Controlo (Portugal):</strong> Tem o direito de apresentar reclamação junto da <strong>Comissão Nacional de Proteção de Dados (CNPD)</strong> através de <a href="https://www.cnpd.pt/cidadaos/participacoes/"><code>https://www.cnpd.pt/cidadaos/participacoes/</code></a>, ou junto da autoridade competente do seu Estado-Membro na UE.</li>
+        <li><strong>Menores:</strong> A Aplicação não se destina a crianças. Nos termos do artigo 8.º do RGPD e do artigo 16.º da Lei n.º 58/2019, a idade do consentimento digital em Portugal é de <strong>13 anos</strong> (variando entre 13 e 16 anos noutros Estados-Membros da UE).</li>
+        </ol>
+        <h2>10. Alinhamento com a Secção Data Safety da Google Play</h2>
+        <p>Nos termos da política Data Safety da Google Play (<a href="https://support.google.com/googleplay/android-developer/answer/10787469"><code>https://support.google.com/googleplay/android-developer/answer/10787469</code></a>):</p>
+        <ul>
+        <li>Os registos GNSS processados apenas localmente em Room e nunca enviados para fora do dispositivo não constituem «recolha de dados» (<em>data collection</em>) para efeitos da Data Safety.</li>
+        <li>Contudo, dado que o carregamento de mosaicos em <code>tile.openstreetmap.org</code> expõe o endereço IP e a área de mapa visualizada (<code>z/x/y</code>) à OSMF, <strong>deve confirmar-se antes da submissão que as declarações na Data Safety (incluindo eventual declaração de localização aproximada / pedidos de mapa) estão inteiramente alinhadas com a Secção 3 desta Política</strong>.</li>
+        <li>Não existem contas de utilizador, pelo que não é aplicável o requisito de fluxo de eliminação de conta dentro da app/web (devendo ainda assim responder às questões de eliminação de dados no formulário Data Safety).</li>
+        </ul>
+        <h2>11. Alterações a Esta Política</h2>
+        <p>Podemos atualizar esta Política de Privacidade para refletir alterações na Aplicação ou requisitos legais. A versão em vigor estará sempre publicada em <a href="https://frontseaintelligence.com/pt/gps/privacy/"><code>https://frontseaintelligence.com/pt/gps/privacy/</code></a> e ligada no ecrã «Sobre» da Aplicação.</p>
+      </article>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 FrontSea Intelligence</p>
+        <p><a href="/">frontseaintelligence.com</a></p>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

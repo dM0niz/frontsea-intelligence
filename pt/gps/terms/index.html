@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <title>Termos de Utilização — FrontSea GPS / FrontSea GPS Logger</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Termos de Utilização da aplicação Android FrontSea GPS / FrontSea GPS Logger (com.frontsea.gps).">
+  <link rel="canonical" href="https://frontseaintelligence.com/pt/gps/terms/">
+  <link rel="alternate" hreflang="en" href="https://frontseaintelligence.com/gps/terms/">
+  <link rel="alternate" hreflang="pt-PT" href="https://frontseaintelligence.com/pt/gps/terms/">
+  <link rel="alternate" hreflang="x-default" href="https://frontseaintelligence.com/gps/terms/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05080d;
+      --text: #e6eef6;
+      --text-muted: rgba(230, 238, 246, 0.65);
+      --text-soft: rgba(230, 238, 246, 0.88);
+      --border: rgba(230, 238, 246, 0.1);
+      --border-hover: rgba(230, 238, 246, 0.22);
+      --blue: #4da6ff;
+      --blue-glow: rgba(77, 166, 255, 0.15);
+      --yellow: #eab308;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --content-width: 760px;
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: var(--bg);
+    }
+
+    .bg-gradient {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(77, 166, 255, 0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(30, 100, 200, 0.06) 0%, transparent 50%);
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      padding: clamp(2rem, 6vw, 4rem) 0 5rem;
+    }
+
+    .container {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover { color: var(--text); }
+
+    .page-header {
+      margin-bottom: 2rem;
+    }
+
+    .page-header img {
+      width: 64px;
+      margin-bottom: 1.25rem;
+      filter: drop-shadow(0 0 20px var(--blue-glow));
+    }
+
+    .page-header h1 {
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .page-nav {
+      font-size: 0.95rem;
+      margin: 0 0 1rem;
+      color: var(--text-muted);
+    }
+
+    .page-nav a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .page-nav a:hover { text-decoration: underline; }
+
+    .page-nav .sep {
+      margin: 0 0.55rem;
+      color: var(--text-muted);
+    }
+
+    .page-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0 0 0.35rem;
+    }
+
+    .page-meta:last-child { margin-bottom: 0; }
+
+    .page-meta code,
+    .policy-content code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.05em 0.35em;
+    }
+
+    .policy-content {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+    }
+
+    .policy-content h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 2rem 0 0.75rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .policy-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .policy-content h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin: 1.4rem 0 0.6rem;
+      color: var(--text);
+    }
+
+    .policy-content p,
+    .policy-content li {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      line-height: 1.75;
+    }
+
+    .policy-content p { margin: 0 0 1rem; }
+
+    .policy-content ul,
+    .policy-content ol {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    .policy-content li { margin-bottom: 0.45rem; }
+
+    .policy-content li > ul,
+    .policy-content li > ol {
+      margin: 0.45rem 0 0.2rem;
+    }
+
+    .policy-content a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .policy-content a:hover { text-decoration: underline; }
+
+    .policy-content a code {
+      color: var(--blue);
+    }
+
+    .policy-content blockquote {
+      margin: 0 0 1.25rem;
+      padding: 1rem 1.15rem;
+      background: rgba(77, 166, 255, 0.06);
+      border: 1px solid rgba(77, 166, 255, 0.28);
+      border-left: 3px solid var(--blue);
+      border-radius: var(--radius-sm);
+    }
+
+    .policy-content blockquote p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 1.75rem 0;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 1.5rem;
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .site-footer p { margin: 0.25rem 0; }
+
+    .site-footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .site-footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <div class="bg-layer" aria-hidden="true"></div>
+  <div class="bg-gradient" aria-hidden="true"></div>
+
+  <div class="page">
+    <div class="container">
+
+      <a href="/" class="back-link">← Voltar à FrontSea Intelligence</a>
+
+      <header class="page-header">
+        <img src="/logo-dark.png" alt="FrontSea Intelligence">
+        <h1>Termos de Utilização — FrontSea GPS / FrontSea GPS Logger</h1>
+        <p class="page-nav">
+          <strong>English:</strong> <a href="/gps/terms/">https://frontseaintelligence.com/gps/terms/</a><span class="sep">·</span><a href="/pt/gps/privacy/">Política de Privacidade</a>
+        </p>
+        <p class="page-meta"><strong>Última atualização:</strong> 2026-11-21</p>
+        <p class="page-meta"><strong>Aplicação:</strong> FrontSea GPS / FrontSea GPS Logger (<code>com.frontsea.gps</code>), versão 1.0.3+</p>
+        <p class="page-meta"><strong>Descrição resumida:</strong> <em>«Logger GNSS marítimo: o registo funciona offline, o mapa necessita de ligação à Internet.»</em></p>
+      </header>
+
+      <article class="policy-content">
+        <h2>1. Identificação do Fornecedor</h2>
+        <p>Os presentes Termos de Utilização («Termos») regulam a transferência e utilização da aplicação móvel <strong>FrontSea GPS</strong> / <strong>FrontSea GPS Logger</strong> («Aplicação»), disponibilizada gratuitamente por:</p>
+        <ul>
+        <li><strong>Fornecedor:</strong> Diogo Bravo Botelho Moniz, agindo em nome próprio na qualidade de trabalhador independente / empresário em nome individual com atividade aberta em Portugal, sob a marca <strong>FrontSea Intelligence</strong></li>
+        <li><strong>Número de Identificação Fiscal (NIF):</strong> 234623470<br />
+        <em>(O NIF é publicado em cumprimento do dever de informação do prestador previsto no artigo 10.º, n.º 1, alínea d), do Decreto-Lei n.º 7/2004, de 7 de janeiro, relativo aos serviços da sociedade de informação / comércio eletrónico, que exige a disponibilização permanente e de fácil acesso de elementos completos de identificação, incluindo o número de identificação fiscal. Texto consolidado oficial, última alteração em 15 de abril de 2026, em vigor: <a href="https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-73199154">https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-73199154</a>)</em></li>
+        <li><strong>Morada:</strong> Rua da Trindade n.º 12, 4.º andar, 1200-468 Lisboa, Portugal</li>
+        <li><strong>País de estabelecimento:</strong> Portugal</li>
+        <li><strong>Email de contacto:</strong> <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a></li>
+        <li><strong>Sítio web:</strong> <a href="https://frontseaintelligence.com"><code>https://frontseaintelligence.com</code></a></li>
+        </ul>
+        <p>Ao instalar ou utilizar a Aplicação, declara que leu e aceita os presentes Termos. Caso não concorde, não instale nem utilize a Aplicação.</p>
+        <h2>2. Finalidade e Âmbito da Aplicação</h2>
+        <p>A <strong>finalidade principal da Aplicação não é a navegação</strong>. Trata-se de uma <strong>ferramenta técnica de registo e de ponte de dados (<em>data-bridge</em>)</strong> que:</p>
+        <ol>
+        <li><strong>grava logs GNSS / de navegação de elevada qualidade</strong> localmente no dispositivo, para posterior análise técnica; e</li>
+        <li>opcionalmente, através do <strong>GPS Bridge</strong>, envia a posição atual do dispositivo em sentenças NMEA por USB (localhost) ou Wi-Fi local (porta TCP <code>10110</code>) para <strong>software de navegação de terceiros</strong> escolhido e operado pelo utilizador (exemplos incluem TimeZero e OpenCPN — ver Secção 6).</li>
+        </ol>
+        <p>O mapa online é um auxílio visual opcional para consulta dos registos e requer ligação à Internet. O registo GNSS funciona offline.</p>
+        <h2>3. AVISO IMPORTANTE DE SEGURANÇA E NÃO-NAVEGAÇÃO (LEITURA OBRIGATÓRIA)</h2>
+        <blockquote>
+        <p><strong>NÃO É UM AUXÍLIO À NAVEGAÇÃO NEM EQUIPAMENTO CERTIFICADO — NÃO UTILIZAR PARA NAVEGAÇÃO PRIMÁRIA</strong></p>
+        <p>O FrontSea GPS Logger é uma <strong>ferramenta técnica de registo e de ponte de dados</strong>. <strong>NÃO</strong> é um auxílio à navegação, <strong>NÃO</strong> é um equipamento marítimo certificado nos termos da Diretiva 2014/90/UE ou do Decreto-Lei n.º 63/2017, <strong>NÃO</strong> dispõe de homologação SOLAS nem para dotação obrigatória de embarcações, e <strong>NÃO SUBSTITUI</strong> cartas náuticas oficiais, Avisos aos Navegantes, equipamentos de navegação e salvação exigidos por lei (designadamente nos termos do artigo 30.º do Decreto-Lei n.º 93/2018) nem a prudência e boas práticas da marinharia.</p>
+        <p><strong>NÃO</strong> utilize a Aplicação, o mapa exibido ou os dados enviados pelo GPS Bridge como auxílio único ou primário à navegação, prevenção de abalroamentos, planeamento de derrotas ou salvaguarda da vida humana no mar.</p>
+        </blockquote>
+        <h2>4. Aplicação Gratuita e Licença de Utilização</h2>
+        <ol>
+        <li><strong>Gratuitidade:</strong> A Aplicação é disponibilizada gratuitamente, sem criação de conta, subscrições, compras integradas ou publicidade.</li>
+        <li><strong>Concessão de Licença:</strong> Mediante o cumprimento destes Termos, o Fornecedor concede-lhe uma licença pessoal, limitada, não exclusiva, intransmissível, revogável, mundial e gratuita para instalar e utilizar a Aplicação em dispositivos Android compatíveis que possua ou controle.</li>
+        <li><strong>Restrições:</strong> Salvo nos casos imperativamente permitidos por lei aplicável (incluindo exceções legais de interoperabilidade de programas de computador) ou pelas licenças dos componentes open-source incluídos, não pode vender, alugar, sublicenciar, redistribuir comercialmente nem apresentar a Aplicação como auxílio à navegação ou como equipamento oficial ou certificado de navegação.</li>
+        </ol>
+        <h2>5. Limitações de Precisão GNSS e Técnicas</h2>
+        <ol>
+        <li><strong>Limitações do Hardware de Consumo:</strong> As leituras de posição, velocidade no fundo (SOG), rumo no fundo (COG), altitude, distância (incluindo milhas náuticas e nós) e dados de satélites dependem exclusivamente do recetor GNSS do seu telemóvel/tablet, antena, visibilidade do céu, condições atmosféricas/multipercurso e gestão do sistema operativo Android (como otimização de bateria).</li>
+        <li><strong>Sem Precisão Topográfica ou Hidrográfica:</strong> A Aplicação regista dados GNSS brutos do dispositivo e <strong>não</strong> constitui instrumentação calibrada nem de precisão topográfica ou hidrográfica.</li>
+        <li><strong>Funcionamento em Segundo Plano / Ecrã Desligado:</strong> O registo contínuo ou funcionamento do GPS Bridge com o ecrã desligado depende de Serviços em Primeiro Plano Android (<code>GnssForegroundService</code> e <code>NmeaForegroundService</code>), podendo ser interrompido por políticas agressivas de poupança de energia do fabricante do dispositivo ou bateria fraca, com eventual interrupção do fluxo do bridge.</li>
+        </ol>
+        <h2>6. Responsabilidade do Utilizador: Exportações, Diagnósticos, GPS Bridge e Software de Terceiros ``</h2>
+        <ol>
+        <li><strong>Armazenamento Local e Exportações:</strong> Os registos de viagens permanecem guardados apenas no seu dispositivo. Quando inicia manualmente uma exportação (GPX, CSV, JSONL ou pacote de diagnósticos) através da folha de partilha do Android, ou mantém cópias em <code>Android/data/com.frontsea.gps/files/diagnostics/</code>, <strong>é exclusivamente responsável</strong> pela verificação, proteção, conservação e partilha desses ficheiros com quaisquer aplicações ou destinatários terceiros.</li>
+        <li><strong>GPS Bridge (Servidor TCP NMEA Local — Porta 10110):</strong><ul>
+        <li>A Aplicação inclui um servidor TCP local de sentenças NMEA (máximo de 2 clientes em simultâneo) que pode transmitir a posição atual do dispositivo para software de terceiros escolhido pelo utilizador.</li>
+        <li><strong>Modo USB:</strong> Escuta apenas em <code>127.0.0.1</code> (localhost). Quando o bridge Wi-Fi é parado, a Aplicação regressa automaticamente ao modo USB.</li>
+        <li><strong>Modo Wi-Fi (Opcional / Opt-in) — Segurança da Rede Local:</strong> Ao ativar expressamente o modo Wi-Fi após o diálogo de aviso na Aplicação, esta transmite a posição NMEA em tempo real na rede local através da porta TCP <code>10110</code> <strong>sem palavra-passe, código de emparelhamento nem cifragem</strong>. Enquanto o modo Wi-Fi estiver ativo, a sua posição fica exposta nessa rede local e qualquer dispositivo ligado à mesma Wi-Fi/LAN poderá ligar-se e lê-la. Utilize o modo Wi-Fi apenas em <strong>redes locais fidedignas e seguras</strong>.</li>
+        </ul>
+        </li>
+        <li><strong>Utilização com Software de Navegação de Terceiros — A Responsabilidade pela Navegação Permanece no Utilizador:</strong> `` Se ligar o GPS Bridge a software de navegação de terceiros, <strong>continua a ser exclusivamente responsável pela condução da navegação</strong>. Deve continuar a utilizar os meios <strong>primários</strong> certificados ou legalmente exigidos, incluindo cartas náuticas oficiais, ECDIS ou recetores GNSS aprovados quando exigidos, e a vigia nos termos do Regulamento Internacional para Evitar Abalroamentos no Mar (COLREG), referido no artigo 30.º do Decreto-Lei n.º 93/2018. O Fornecedor <strong>não garante</strong> a exatidão, continuidade, disponibilidade ou latência dos dados de posição enviados pelo GPS Bridge.</li>
+        <li><strong>Software de Terceiros Independente (Apenas Exemplos):</strong> Produtos como <strong>TimeZero</strong> e <strong>OpenCPN</strong> são aplicações independentes de terceiros. São referidos nestes Termos <strong>apenas a título de exemplo</strong> de software ao qual o utilizador pode optar por ligar o GPS Bridge. <strong>Não têm qualquer afiliação, patrocínio ou endosso</strong> da FrontSea ou do Fornecedor. Esses produtos estão sujeitos aos respetivos termos, licenças e políticas de privacidade. Todas as marcas comerciais pertencem aos seus respetivos titulares.</li>
+        </ol>
+        <h2>7. Serviço de Mapas de Terceiros (OpenStreetMap Foundation)</h2>
+        <ol>
+        <li><strong>Mosaicos Online:</strong> Embora o registo GNSS funcione offline, a visualização do mapa interativo necessita de ligação à Internet para carregar mosaicos de <a href="https://tile.openstreetmap.org/{z}/{x}/{y}.png"><code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code></a>.</li>
+        <li><strong>Termos de Terceiros e Ausência de SLA:</strong> Os dados cartográficos são © OpenStreetMap contributors sob licença Open Database Licence (ODbL 1.0). Os servidores de mosaicos são operados pela OpenStreetMap Foundation (OSMF) nos termos da respetiva Política de Utilização de Mosaicos (<a href="https://operations.osmfoundation.org/policies/tiles/"><code>https://operations.osmfoundation.org/policies/tiles/</code></a>), em regime de melhor esforço, <strong>sem acordo de nível de serviço (SLA)</strong> nem garantia de disponibilidade contínua, podendo a OSMF limitar ou bloquear acessos sem aviso prévio.</li>
+        <li><strong>Proibição de Extração Massiva:</strong> É proibido utilizar a Aplicação ou manipular pedidos para descarregamento em massa (<em>scraping</em>) ou pré-carregamento offline de mosaicos da OSMF.</li>
+        </ol>
+        <h2>8. Componentes Open-Source</h2>
+        <p>A Aplicação integra software open-source de terceiros (incluindo Leaflet 1.9.4 sob licença BSD-2-Clause, dados OpenStreetMap sob ODbL 1.0, e bibliotecas AndroidX, Material Components, Kotlin e kotlinx.coroutines sob licença Apache 2.0 e respetivos avisos). Os textos completos das licenças e avisos aplicáveis estão disponíveis no ecrã «Sobre» / «Licenças Open Source» da Aplicação.</p>
+        <h2>9. Garantias e Limitação de Responsabilidade ``</h2>
+        <ol>
+        <li><strong>Disponibilização «Tal Como Está»:</strong> Na máxima extensão permitida pela lei aplicável, a Aplicação é fornecida «tal como está» e «conforme disponível», sem garantias comerciais expressas ou implícitas de disponibilidade ininterrupta, de aptidão como auxílio à navegação ou equipamento marítimo certificado, ou de funcionamento isento de erros.</li>
+        <li><strong>Salvaguarda de Responsabilidade Legal Imperativa (Direito da UE e Português):</strong> Nada nos presentes Termos exclui ou limita a responsabilidade do Fornecedor nos casos em que tal exclusão ou limitação seja proibida por lei imperativa, incluindo responsabilidade por:<ul>
+        <li><strong>morte ou danos pessoais (ofensa à integridade física)</strong>;</li>
+        <li><strong>dolo ou culpa grave</strong>;</li>
+        <li><strong>direitos imperativos de proteção dos consumidores</strong> nos termos da legislação portuguesa (designadamente Lei n.º 24/96 e, quando aplicável, Decreto-Lei n.º 84/2021) ou do Estado-Membro da UE da residência habitual do consumidor; e</li>
+        <li><strong>responsabilidade objetiva por produtos defeituosos</strong> nos termos da legislação aplicável, incluindo a Diretiva 85/374/CEE (Decreto-Lei n.º 383/89) e, para produtos colocados no mercado ou em serviço após 8 de dezembro de 2026, a <strong>Diretiva (UE) 2024/2853</strong> (que abrange expressamente o software no artigo 4.º, n.º 1, e proíbe a exclusão ou limitação contratual de responsabilidade perante o lesado no artigo 15.º).</li>
+        </ul>
+        </li>
+        <li><strong>Limitação Permitida nos Restantes Casos:</strong> Sem prejuízo do disposto no n.º 9.2, o Fornecedor não responde por danos indiretos ou consequenciais, perda de dados armazenados apenas no dispositivo do utilizador, indisponibilidade dos mosaicos da OSMF, ou utilização da Aplicação em violação do Aviso de Segurança da Secção 3, das disposições do GPS Bridge da Secção 6, ou em redes Wi-Fi inseguras.</li>
+        </ol>
+        <h2>10. Lei Aplicável, Foro e Resolução Alternativa de Litígios de Consumo (RAL)</h2>
+        <ol>
+        <li><strong>Lei Aplicável:</strong> Estes Termos regem-se pela <strong>lei portuguesa</strong>, sem prejuízo das normas imperativas de proteção do consumidor do Estado-Membro da UE onde o utilizador tenha residência habitual.</li>
+        <li><strong>Jurisdição:</strong> Os litígios emergentes são submetidos aos tribunais competentes nos termos da legislação processual portuguesa e europeia aplicável.</li>
+        <li><strong>Resolução Alternativa de Litígios de Consumo (RAL — Lei n.º 144/2015):</strong><ul>
+        <li>Nos termos da Lei n.º 144/2015, de 8 de setembro (na redação dada pelo Decreto-Lei n.º 102/2017), o Fornecedor não está sujeito a arbitragem necessária e não aderiu a entidades de Resolução Alternativa de Litígios de Consumo.</li>
+        <li>Informação atualizada sobre as entidades de RAL em Portugal (incluindo o CNIACC — <a href="https://www.cniacc.pt/pt/"><code>https://www.cniacc.pt/pt/</code></a> — e centros regionais de arbitragem de conflitos de consumo) encontra-se disponível no Portal do Consumidor da Direção-Geral do Consumidor em <a href="https://www.consumidor.gov.pt"><code>https://www.consumidor.gov.pt</code></a>.</li>
+        </ul>
+        </li>
+        </ol>
+        <h2>11. Alterações e Contacto</h2>
+        <p>Podemos atualizar estes Termos periodicamente. A versão atualizada será publicada em <a href="https://frontseaintelligence.com/pt/gps/terms/"><code>https://frontseaintelligence.com/pt/gps/terms/</code></a> com indicação da data da última atualização.</p>
+        <p>Para questões relativas a estes Termos, contacte: <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a>.</p>
+      </article>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 FrontSea Intelligence</p>
+        <p><a href="/">frontseaintelligence.com</a></p>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>
