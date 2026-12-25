@@ -251,7 +251,7 @@
           <strong>English:</strong> <a href="/visus/privacy/">https://frontseaintelligence.com/visus/privacy/</a>
         </p>
         <p class="page-meta"><strong>Última atualização:</strong> 2026-12-25</p>
-        <p class="page-meta"><strong>Aplicação:</strong> VISUS AI Free (<code>com.frontsea.visus</code>), versão 0.8.5</p>
+        <p class="page-meta"><strong>Aplicação:</strong> VISUS AI Free (<code>com.frontsea.visus</code>), versão 0.8.6</p>
         <p class="page-meta"><strong>Edição:</strong> <em>SIMPLE híbrida / offline-ready (mapas OSM online + .mbtiles offline)</em></p>
       </header>
 
@@ -266,10 +266,10 @@
           <li><strong>Idade mínima:</strong> <strong>16 anos</strong>, alinhada com a política de privacidade da Azure AI Weather.</li>
         </ul>
 
-        <h2>2. O que esta versão faz (v0.8.5)</h2>
+        <h2>2. O que esta versão faz (v0.8.6)</h2>
         <ul>
           <li><strong>AIS Live:</strong> OFF | <strong>Weather Chat:</strong> OFF | telemetria ONNX Runtime (<code>TelemetryInitializer</code>) removida do manifesto</li>
-          <li>A <code>INTERNET</code> é usada para carregar tiles do OpenStreetMap (<a href="https://tile.openstreetmap.org/{z}/{x}/{y}.png"><code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code></a>) no MapLibre, com User-Agent identificador <code>VISUS-AI-Free/0.8.5 (Android; contact@frontseaintelligence.com)</code> e cache normal de tiles no dispositivo (sem descarga em massa / prefetch) e, apenas se iniciares sessão na Azure AI Weather, para os pedidos opcionais descritos na secção 2b</li>
+          <li>A <code>INTERNET</code> é usada para carregar tiles do OpenStreetMap (<a href="https://tile.openstreetmap.org/{z}/{x}/{y}.png"><code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code></a>) no MapLibre, com User-Agent identificador <code>VISUS-AI-Free/0.8.6 (Android; contact@frontseaintelligence.com)</code> e cache normal de tiles no dispositivo (sem descarga em massa / prefetch) e, apenas se iniciares sessão na Azure AI Weather, para os pedidos opcionais descritos na secção 2b</li>
           <li>Ao carregar esses tiles, a OpenStreetMap Foundation (OSMF) recebe metadados HTTP normais do pedido (endereço IP, coordenadas dos tiles <code>z/x/y</code> da área visível no mapa e User-Agent) ao abrigo da política da OSMF — sem sessão iniciada na Azure AI Weather, a FrontSea não envia nome do skipper/barco, trilhas, waypoints nem posições GNSS a nenhum servidor</li>
           <li>O OkHttp é usado pelo MapLibre para esses pedidos de tiles OSM e, apenas se iniciares sessão, pelo cliente opcional da Azure AI Weather (secção 2b); nunca para AIS Live ou Weather Chat</li>
           <li>Sem analítica, sem anúncios, sem câmara. A VISUS AI Free não tem conta própria; a única conta é a conta opcional Pro/Founders (fase beta/teste) da Azure AI Weather (secção 2b), e a palavra-passe nunca fica guardada no dispositivo</li>
@@ -283,7 +283,7 @@
 
         <h2>2a. Mapas OpenStreetMap online</h2>
         <ul>
-          <li>Para mostrar o mapa base online, a app pede tiles a <a href="https://tile.openstreetmap.org"><code>https://tile.openstreetmap.org</code></a>, operado pela OpenStreetMap Foundation (OSMF), St John's Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Reino Unido. A OSMF recebe o endereço IP, o User-Agent <code>VISUS-AI-Free/0.8.5 (Android; contact@frontseaintelligence.com)</code> e as coordenadas <code>z/x/y</code> dos tiles da área visível. Se o mapa estiver centrado ou a seguir a tua posição, essa área pode indicar a tua localização aproximada.</li>
+          <li>Para mostrar o mapa base online, a app pede tiles a <a href="https://tile.openstreetmap.org"><code>https://tile.openstreetmap.org</code></a>, operado pela OpenStreetMap Foundation (OSMF), St John's Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Reino Unido. A OSMF recebe o endereço IP, o User-Agent <code>VISUS-AI-Free/0.8.6 (Android; contact@frontseaintelligence.com)</code> e as coordenadas <code>z/x/y</code> dos tiles da área visível. Se o mapa estiver centrado ou a seguir a tua posição, essa área pode indicar a tua localização aproximada.</li>
           <li><strong>Fundamento jurídico:</strong> interesse legítimo — art. 6.º(1)(f) RGPD — em disponibilizar um mapa base funcional.</li>
           <li>A OSMF trata estes dados como responsável independente, segundo a sua política de privacidade: <a href="https://osmfoundation.org/wiki/Privacy_Policy"><code>https://osmfoundation.org/wiki/Privacy_Policy</code></a>. Os tiles são servidos através de uma rede global de servidores de cache (rede de distribuição de conteúdos da Fastly), pelo que o pedido pode ser servido por um servidor no Reino Unido, no Espaço Económico Europeu ou noutros países, incluindo fora deles. As transferências para o Reino Unido estão cobertas pela decisão de adequação da Comissão Europeia, renovada em <strong>19/12/2025</strong> e válida até <strong>27/12/2031</strong>. A OSMF, como responsável independente, descreve o tratamento e as salvaguardas aplicáveis na sua política de privacidade.</li>
           <li>Podes evitar estes pedidos usando uma carta <code>.mbtiles</code> importada sem ligação à Internet.</li>
