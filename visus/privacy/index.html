@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — VISUS AI Free</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for the VISUS AI Free Android application (com.frontsea.visus).">
+  <link rel="canonical" href="https://frontseaintelligence.com/visus/privacy/">
+  <link rel="alternate" hreflang="en" href="https://frontseaintelligence.com/visus/privacy/">
+  <link rel="alternate" hreflang="pt-PT" href="https://frontseaintelligence.com/pt/visus/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://frontseaintelligence.com/visus/privacy/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05080d;
+      --text: #e6eef6;
+      --text-muted: rgba(230, 238, 246, 0.65);
+      --text-soft: rgba(230, 238, 246, 0.88);
+      --border: rgba(230, 238, 246, 0.1);
+      --border-hover: rgba(230, 238, 246, 0.22);
+      --blue: #4da6ff;
+      --blue-glow: rgba(77, 166, 255, 0.15);
+      --yellow: #eab308;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --content-width: 760px;
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: var(--bg);
+    }
+
+    .bg-gradient {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(77, 166, 255, 0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(30, 100, 200, 0.06) 0%, transparent 50%);
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      padding: clamp(2rem, 6vw, 4rem) 0 5rem;
+    }
+
+    .container {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover { color: var(--text); }
+
+    .page-header {
+      margin-bottom: 2rem;
+    }
+
+    .page-header img {
+      width: 64px;
+      margin-bottom: 1.25rem;
+      filter: drop-shadow(0 0 20px var(--blue-glow));
+    }
+
+    .page-header h1 {
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .page-nav {
+      font-size: 0.95rem;
+      margin: 0 0 1rem;
+      color: var(--text-muted);
+    }
+
+    .page-nav a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .page-nav a:hover { text-decoration: underline; }
+
+    .page-nav .sep {
+      margin: 0 0.55rem;
+      color: var(--text-muted);
+    }
+
+    .page-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0 0 0.35rem;
+    }
+
+    .page-meta:last-child { margin-bottom: 0; }
+
+    .page-meta code,
+    .policy-content code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.05em 0.35em;
+    }
+
+    .policy-content {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+    }
+
+    .policy-content h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 2rem 0 0.75rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .policy-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .policy-content h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin: 1.4rem 0 0.6rem;
+      color: var(--text);
+    }
+
+    .policy-content p,
+    .policy-content li {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      line-height: 1.75;
+    }
+
+    .policy-content p { margin: 0 0 1rem; }
+
+    .policy-content ul,
+    .policy-content ol {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    .policy-content li { margin-bottom: 0.45rem; }
+
+    .policy-content li > ul,
+    .policy-content li > ol {
+      margin: 0.45rem 0 0.2rem;
+    }
+
+    .policy-content a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .policy-content a:hover { text-decoration: underline; }
+
+    .policy-content a code {
+      color: var(--blue);
+    }
+
+    .policy-content blockquote {
+      margin: 0 0 1.25rem;
+      padding: 1rem 1.15rem;
+      background: rgba(77, 166, 255, 0.06);
+      border: 1px solid rgba(77, 166, 255, 0.28);
+      border-left: 3px solid var(--blue);
+      border-radius: var(--radius-sm);
+    }
+
+    .policy-content blockquote p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 1.75rem 0;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 1.5rem;
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .site-footer p { margin: 0.25rem 0; }
+
+    .site-footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .site-footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <div class="bg-layer" aria-hidden="true"></div>
+  <div class="bg-gradient" aria-hidden="true"></div>
+
+  <div class="page">
+    <div class="container">
+
+      <a href="/" class="back-link">← Back to FrontSea Intelligence</a>
+
+      <header class="page-header">
+        <img src="/logo-dark.png" alt="FrontSea Intelligence">
+        <h1>Privacy Policy — VISUS AI Free</h1>
+        <p class="page-nav">
+          <strong>Português (pt-PT):</strong> <a href="/pt/visus/privacy/">https://frontseaintelligence.com/pt/visus/privacy/</a>
+        </p>
+        <p class="page-meta"><strong>Last updated:</strong> 2026-12-25</p>
+        <p class="page-meta"><strong>Application:</strong> VISUS AI Free (<code>com.frontsea.visus</code>), version 0.8.5</p>
+        <p class="page-meta"><strong>Edition:</strong> <em>SIMPLE hybrid / offline-ready (online OSM maps + offline .mbtiles)</em></p>
+      </header>
+
+      <article class="policy-content">
+        <h2>1. Controller</h2>
+        <ul>
+          <li><strong>FrontSea Intelligence / Diogo Bravo Botelho Moniz</strong> (<em>empresário em nome individual</em> / sole trader, Portugal)</li>
+          <li><strong>NIF:</strong> 234623470</li>
+          <li><strong>Address:</strong> Rua da Trindade n.º 12, 4.º andar, 1200-468 Lisboa, Portugal</li>
+          <li><strong>Email:</strong> <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a></li>
+          <li><strong>Supervisory authority:</strong> CNPD — <a href="https://www.cnpd.pt"><code>https://www.cnpd.pt</code></a> (complaints: <a href="https://www.cnpd.pt/cidadaos/participacoes/"><code>https://www.cnpd.pt/cidadaos/participacoes/</code></a>)</li>
+          <li><strong>Minimum age:</strong> <strong>16 years</strong>, aligned with the Azure AI Weather privacy policy.</li>
+        </ul>
+
+        <h2>2. What this version does (v0.8.5)</h2>
+        <ul>
+          <li><strong>AIS Live:</strong> OFF | <strong>Weather Chat:</strong> OFF | ONNX Runtime telemetry (<code>TelemetryInitializer</code>) removed from the merged manifest</li>
+          <li><code>INTERNET</code> is used to load OpenStreetMap raster tiles (<a href="https://tile.openstreetmap.org/{z}/{x}/{y}.png"><code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code></a>) in MapLibre, with identifying User-Agent <code>VISUS-AI-Free/0.8.5 (Android; contact@frontseaintelligence.com)</code> and MapLibre's normal on-device tile cache (no bulk download / prefetch), and, only if you sign in to Azure AI Weather, for the optional requests described in section 2b</li>
+          <li>When those tiles are requested, the OpenStreetMap Foundation (OSMF) receives ordinary HTTP request metadata (your IP address, the <code>z/x/y</code> tile coordinates for the visible map area, and the User-Agent) under the OSMF privacy / tile usage policy — unless you sign in to Azure AI Weather, FrontSea does not send skipper/boat name, tracks, waypoints or GNSS positions to any server</li>
+          <li>OkHttp is used by MapLibre for those OSM tile requests and, only if you sign in, by the optional Azure AI Weather client (section 2b); never for AIS Live or Weather Chat</li>
+          <li>No analytics, no ads, no crash reporters, no camera. VISUS AI Free has no account of its own; the only account is the optional Pro/Founders (beta/test phase) account of Azure AI Weather (section 2b), and the password is never stored on the device</li>
+          <li>Precise location is used only after you tap Start GNSS and only while GNSS is running. Without signing in to Azure AI Weather, it stays only on this device (vessel position, SOG/COG, local track, GEBCO depth lookup, CPA/COLREG advisories). If you optionally sign in and request weather data, your precise coordinates are sent to <a href="https://app.azureaiweather.com"><code>app.azureaiweather.com</code></a> (section 2b)</li>
+          <li>No <code>ACCESS_BACKGROUND_LOCATION</code>; Stop GNSS ends the foreground service immediately</li>
+          <li>Voyages, waypoints, Depth Guard / Skipper prefs and imported <code>.mbtiles</code> stay in app-private storage (Room <code>visus.db</code>, <code>filesDir/charts/</code>); <code>allowBackup=false</code></li>
+          <li>DEMO voyages are stored as <code>DEMO_LOCAL_ONLY</code> and are never queued for real upload</li>
+          <li>Voluntary emails you send to <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a> for support or to report a security / vulnerability notice (including under the Cyber Resilience Act / Regulation (EU) 2024/2847 art. 14) are processed solely to reply and resolve that request</li>
+          <li>If this app is distributed via Google Play, Google may collect aggregate installation / stability metrics in Play Console under Google's own privacy policy (FrontSea does not receive raw device identifiers from that channel)</li>
+        </ul>
+
+        <h2>2a. Online OpenStreetMap maps</h2>
+        <ul>
+          <li>To display the online basemap, the app requests tiles from <a href="https://tile.openstreetmap.org"><code>https://tile.openstreetmap.org</code></a>, operated by the OpenStreetMap Foundation (OSMF), St John's Innovation Centre, Cowley Road, Cambridge, CB4 0WS, United Kingdom. The OSMF receives the IP address, the User-Agent <code>VISUS-AI-Free/0.8.5 (Android; contact@frontseaintelligence.com)</code> and the <code>z/x/y</code> coordinates of the tiles for the visible area. If the map is centred on or following your position, that area may indicate your approximate location.</li>
+          <li><strong>Legal basis:</strong> legitimate interest — GDPR Art. 6(1)(f) — to provide a functional base map.</li>
+          <li>The OSMF processes this data as an independent controller, under its privacy policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy"><code>https://osmfoundation.org/wiki/Privacy_Policy</code></a>. Tiles are served through a global network of cache servers (the Fastly content delivery network), so the request may be served by a server in the United Kingdom, the European Economic Area or other countries, including outside them. Transfers to the United Kingdom are covered by the European Commission adequacy decision, renewed on <strong>19/12/2025</strong> and valid until <strong>27/12/2031</strong>. The OSMF, as an independent controller, describes the processing and applicable safeguards in its privacy policy.</li>
+          <li>You can avoid these requests by using an imported <code>.mbtiles</code> chart without an Internet connection.</li>
+        </ul>
+
+        <h2>2b. Azure AI Weather (optional — only if you sign in)</h2>
+        <ul>
+          <li>This integration is optional: while signed out, VISUS AI Free makes zero requests to <a href="https://app.azureaiweather.com"><code>app.azureaiweather.com</code></a> and does not send your location or account data to Azure AI Weather.</li>
+          <li>If you sign in with a Pro/Founders (beta/test phase) account and tap Refresh, the app sends your email and password over HTTPS for authentication (Argon2id on server; password is never stored on the device), stores rotating session tokens encrypted with Android Keystore on the device, and sends precise coordinates (lat/lon, full precision to accurately distinguish the Tagus estuary bar S. Julião &lt;-&gt; Bugio vs open coast) plus IP address and User-Agent for session security.</li>
+          <li><strong>Upstream marine weather sources/providers used by the backend:</strong> OpenWeather, Marea, IPMA, and Copernicus Marine.</li>
+          <li><strong>Server logs:</strong> the HTTP access logs of <code>app.azureaiweather.com</code> omit query strings, and the server application logs omit raw coordinates. Situation-cache keys are recorded only as truncated SHA-256 hashes. Server logs are rotated.</li>
+          <li><strong>Controller and Azure AI Weather policy:</strong> the Azure AI Weather service is operated by the same controller (FrontSea Intelligence / Diogo Bravo Botelho Moniz, NIF 234623470). The Azure AI Weather privacy policy is published at <a href="https://app.azureaiweather.com/api/compliance/privacy-policy"><code>https://app.azureaiweather.com/api/compliance/privacy-policy</code></a>. This Privacy Policy is published at <a href="https://frontseaintelligence.com/visus/privacy/"><code>https://frontseaintelligence.com/visus/privacy/</code></a> (Portuguese: <a href="https://frontseaintelligence.com/pt/visus/privacy/"><code>https://frontseaintelligence.com/pt/visus/privacy/</code></a>).</li>
+          <li><strong>Legal basis:</strong> performance of a contract or pre-contractual steps — GDPR Art. 6(1)(b) — for signing in to your Azure AI Weather account and for the marine feed you request. Legitimate interest — GDPR Art. 6(1)(f) — for the IP address and User-Agent processed for session security, abuse prevention and rate limiting; that interest is protecting the account and the service against unauthorised access and abuse.</li>
+          <li><strong>Retention:</strong> your Azure AI Weather account and profile data are kept for the life of the account and for up to 30 days after deletion, as stated in the Azure AI Weather privacy policy <strong>v1.2.0 (2026-12-25)</strong>. Security logs are kept for 90 days. The access token (JWT) is valid for 30 minutes; the refresh token is rotated on each renewal and revoked on sign-out. On this device the session tokens are stored encrypted with Android Keystore AES-256-GCM. When a session is revoked or expires, the server rejects token renewal, and the app then clears the local session. The server keeps an in-memory situation cache for 900 seconds (15 minutes) by default, or for 60 seconds if insight generation fails.</li>
+          <li><strong>Upstream providers and transfers:</strong> after you sign in, when a marine feed update is requested, the coordinates (GNSS position or map centre, as you choose) are sent to <code>app.azureaiweather.com</code>, which uses weather and marine sources (OpenWeather, Marea, IPMA and Copernicus Marine). OpenWeather receives lat/lon. Marea receives latitude/longitude. Copernicus Marine receives a bounding box (bbox) derived from lat/lon when live IBI currents are active. IPMA does not receive the device coordinates in HTTP query strings: open data are fetched in bulk, and the selection is made on the server. Depending on each provider's infrastructure, processing may take place outside the European Economic Area. The Azure AI Weather privacy policy lists OpenWeather as EU/US and states that data processing agreements and Standard Contractual Clauses apply where data leaves the EEA; VISUS AI Free has not audited those contracts.</li>
+          <li><strong>Account and server-side data deletion:</strong> to request deletion of your Azure AI Weather account and of the associated data held on the server, send an email from the account email address to <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a> with the subject &quot;Azure AI Weather account deletion&quot;. Signing out in the app ends the session but does not delete the account. VISUS AI Free only lets you sign in to an existing Azure AI Weather account; it does not let you create an account. Section 3 covers clearing local app data separately.</li>
+        </ul>
+
+        <h2>3. Your rights (GDPR arts. 15–22)</h2>
+        <p>Access, rectification, erasure, restriction, portability and objection. To erase local data: clear app storage or uninstall. To request erasure of your Azure AI Weather account and of the associated data held on the server, email <a href="mailto:contact@frontseaintelligence.com"><code>contact@frontseaintelligence.com</code></a> from the account email address with the subject &quot;Azure AI Weather account deletion&quot; (see section 2b). You may lodge a complaint with CNPD (<a href="https://www.cnpd.pt/cidadaos/participacoes/"><code>https://www.cnpd.pt/cidadaos/participacoes/</code></a>).</p>
+
+        <h2>4. Children</h2>
+        <p>Not directed at children under <strong>16</strong>.</p>
+
+        <h2>5. Changes</h2>
+        <p>Any future enablement of AIS Live or Weather Chat will update this policy and Google Play Data Safety before release.</p>
+      </article>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 FrontSea Intelligence</p>
+        <p><a href="/">frontseaintelligence.com</a></p>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>
